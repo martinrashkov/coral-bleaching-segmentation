@@ -197,15 +197,15 @@ Contains examples for loading and working with the image and mask data.
 
 Contains the underwater image preprocessing pipeline.
 
-### `final_models/unet_baseline.ipynb`
+### `final models/unet_baseline.ipynb`
 
 Contains the U Net baseline training and evaluation.
 
-### `final_models/deeplabv3_segmentation.ipynb`
+### `final models/deeplabv3_segmentation.ipynb`
 
 Contains the DeepLabV3 segmentation experiments.
 
-### `final_models/segformer_segmentation.ipynb`
+### `final models/segformer_segmentation.ipynb`
 
 Contains the SegFormer segmentation experiments, including the uncertainty and evaluation analysis.
 
